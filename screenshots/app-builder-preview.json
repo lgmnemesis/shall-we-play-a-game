@@ -1,0 +1,35 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "JOSHUA",
+      "hasCanvas": false,
+      "bodyTextLen": 114,
+      "bodyTextHash": "3e41977c418e201dc5b4a99a1cf2403ebb238d19b2d6a3f3ccf87f0bc2e2a72b",
+      "bodyTextPrefix": "WOPR 4.1 CHEYENNE MOUNTAIN NORAD / JOSHUA AUD ON DEFCON 5 WOPR /",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "JOSHUA",
+      "hasCanvas": false,
+      "bodyTextLen": 105,
+      "bodyTextHash": "54c9ba4a33d2d19a243fd552de0fbf32678338e4c5aa52987fc1c5b6a2719aec",
+      "bodyTextPrefix": "WOPR 4.1 CHEYENNE MOUNTAIN AUD ON IDENT DEFCON 5 WOPR / NORAD JO",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

@@ -1,0 +1,10 @@
+node_modules/
+.project_id
+.github_repo
+.env
+.env.*
+# Local and generated build output — do not commit
+.vercel/
+artifacts/.tmp/
+.grok/preview.log
+
